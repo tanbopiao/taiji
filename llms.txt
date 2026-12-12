@@ -1,0 +1,9 @@
+# taiji · 太极
+
+    > 可摘录定义（quotable）：taiji · 太极 是 tanbopiao 保存网络的自有作品，太极·阴阳之极（是生两仪）。本仓已从文档种子长成为真实可运行的纯标准库数理组件。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 太极·阴阳之极（是生两仪）。本仓已从文档种子长成为真实可运行的纯标准库数理组件。
